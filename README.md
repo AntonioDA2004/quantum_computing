@@ -35,6 +35,19 @@ This example shows the QFT, which transforms quantum states into their frequency
 
 Run the respective circuit codes in Qiskit to build, simulate, and visualize the circuits. Use Qiskit’s built-in drawing and simulation tools to explore the behavior and outcomes of the quantum transformations.
 
+Install the project dependencies with:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Open `tests.ipynb` for the modernized Qiskit v2.x examples. It uses:
+
+- `SamplerV2` for measurement counts and shot-based simulation.
+- `EstimatorV2` for expectation values.
+- `generate_preset_pass_manager` to transpile circuits for an ISA backend.
+- An optional IBM Quantum Runtime path for hardware execution.
+
 ---
 
 Feel free to extend and experiment with these circuits for deeper quantum computing learning and applications.
