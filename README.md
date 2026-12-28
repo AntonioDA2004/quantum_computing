@@ -35,6 +35,12 @@ This example shows the QFT, which transforms quantum states into their frequency
 
 Run the respective circuit codes in Qiskit to build, simulate, and visualize the circuits. Use Qiskit’s built-in drawing and simulation tools to explore the behavior and outcomes of the quantum transformations.
 
+Use a Python 3.11 interpreter/kernel for the notebook. The deprecation warning means the current kernel is running Python 3.9; installing packages will not change its Python version. Switch the notebook to a Python 3.11 kernel, install the dependencies there, and restart it:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
 ---
 
 Feel free to extend and experiment with these circuits for deeper quantum computing learning and applications.
